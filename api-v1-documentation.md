@@ -1,8 +1,8 @@
 # Routes
 - [User Registration](user-registration)
 - [Authentication](authentication)
-- [Current courses selection](wiki/current-courses-selection)
-- [Create current courses list](wiki/add-current-courses)
+- [Course Catalog](wiki/course-catalog)
+- [SOS courses](wiki/sos-courses)
 - [User course list](wiki/current-courses)
 - [Available tutors for course](wiki/available-tutors)
 - [Retrieve course information](wiki/course-info)
