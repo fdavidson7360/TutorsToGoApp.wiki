@@ -1,1 +1,1 @@
-Welcome to the MastersProject wiki!
+This wiki contains documentation for TutorsToGo's RESTful API
