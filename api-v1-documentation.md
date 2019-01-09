@@ -1,5 +1,5 @@
 # Routes
-- [User Registration](wiki/user-registration)
+- [User Registration](user-registration)
 - [Authentication](authentication)
 - [Current courses selection](wiki/current-courses-selection)
 - [Create current courses list](wiki/add-current-courses)
