@@ -9,8 +9,8 @@ Host: www.somewhere.com
 Content-Type: application/json
 
 {
-  "first_name": "john",
-  "last_name": "doe",
+  "firstname": "john",
+  "lastname": "doe",
   "username": "username",
   "password": "base64encodedpassword",
   "email": "john.doe@tsu.edu",
