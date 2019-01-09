@@ -1,0 +1,1 @@
+registers new users for the service
