@@ -1,9 +1,9 @@
 # Routes
 - [User Registration](wiki/user-registration)
-- Login
-- Current courses selection
-- Update list of current courses
-- User course list
-- Tutors available for a particular course
-- Retrieve course information
-- Retrieve Tutor information
+- [Authentication](wiki/authentication)
+- [Current courses selection](wiki/current-courses-selection)
+- [Create current courses list](wiki/add-current-courses)
+- [User course list](wiki/current-courses)
+- [Available tutors for course)[wiki/available-tutors]
+- (Retrieve course information)[wiki/course-info]
+- (Retrieve Tutor information)[wiki/tutor-info]
