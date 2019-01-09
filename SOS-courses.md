@@ -37,7 +37,7 @@ Content-Type: application/json; charset=utf-8
 Content-Type: application/json
 
 {
-    "error": "You are unauthorized to make that request"
+    "error": "You are not authorized to make that request"
 }
 ```
 
