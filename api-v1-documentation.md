@@ -2,6 +2,7 @@
 - [User Registration](user-registration)
 - [Authentication](authentication)
 - [Course Catalog](course-catalog)
+- [A course from Catalog](course-in-catalog)
 - [SOS courses](SOS-courses)
 - [User course list](current-courses)
 - [Available tutors for course](available-tutors)
