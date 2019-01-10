@@ -53,7 +53,7 @@ Content-Type: application/json
 }
 ```
 
-### Data Error Response
+### Could not find Major
 ```js
 404 Not Found
 Content-Type: application/json
