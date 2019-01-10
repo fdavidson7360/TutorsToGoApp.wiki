@@ -61,7 +61,7 @@ Content-Type: application/json; charset=utf-8
 
 ### Error Response
 ```js
-400 Bad Request
+HTTP/1.1 400 Bad Request
 Content-Type: application/json
 
 {
