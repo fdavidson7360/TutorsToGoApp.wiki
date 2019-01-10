@@ -55,7 +55,7 @@ Content-Type: application/json
 
 ### Data Error Response
 ```js
-400 Bad Request
+404 Not Found
 Content-Type: application/json
 
 {
@@ -65,7 +65,7 @@ Content-Type: application/json
 
 ### No Major Specified Error Response
 ```js
-400 Bad Request
+HTTP/1.1 400 Bad Request
 Content-Type: application/json
 
 {
