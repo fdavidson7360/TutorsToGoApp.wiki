@@ -1,5 +1,5 @@
 # Courses user needs help with
-allows an authenticated user to pick a list of courses he/she needs tutoring in.
+allows an authenticated user to create or update list of courses he/she needs tutoring in.
 The backend is passed a list of CRNs (course registration number) which uniquely
 identifies each course in the school's catalog. I believe it's usually a 5 digit number
 
