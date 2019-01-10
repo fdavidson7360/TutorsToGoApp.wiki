@@ -5,7 +5,7 @@ identifies each course in the school's catalog. I believe it's usually a 5 digit
 
 __NOTE__: All communication is done via SSL/TLS
 
-- HTTP request sample
+### HTTP request sample
 ```js
 POST /users/{user_id}/courses/sos HTTP/1.1
 User-Agent: TutorsToGo/v1/iOS/11.1
@@ -21,7 +21,7 @@ Content-Type: application/json
 ]
 ```
 
-- Success Response
+### Success Response
 ```js
 200 OK
 Content-Type: application/json; charset=utf-8
@@ -31,7 +31,7 @@ Content-Type: application/json; charset=utf-8
 }
 ```
 
-- Authorization Error Response
+### Authorization Error Response
 ```js
 401 Unauthorized
 Content-Type: application/json
@@ -41,7 +41,7 @@ Content-Type: application/json
 }
 ```
 
-- Data Error Response
+### Data Error Response
 ```js
 400 Bad Request
 Content-Type: application/json
