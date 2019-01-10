@@ -5,5 +5,5 @@
 - [Retrieve course information](course-in-catalog)
 - [SOS courses](SOS-courses)
 - [Available tutors for course](tutors-for-course)
-- [Add Tutors to course](add-tutor-for-course)
+- [Assign Tutors to course](course-tutors)
 - [Retrieve Tutor information](tutor-info)
