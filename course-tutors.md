@@ -1,5 +1,5 @@
 # Assign Tutors to Course
-Updates the list of tutors for a course. This is an idempotent operation. You can safely call this multiple times,
+Updates the list of tutors for a course. You can safely post to this route multiple times,
 the server will insert if not present.
 
 __NOTE__: All communication is done via SSL/TLS
