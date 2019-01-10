@@ -15,7 +15,7 @@ sortBy=rating
 
 ### Success Response
 ```js
-200 OK
+HTTP/1.1 200 OK
 Content-Type: application/json; charset=utf-8
 
 [{
@@ -37,7 +37,7 @@ Content-Type: application/json; charset=utf-8
 
 ### No tutors available
 ```js
-200 OK
+HTTP/1.1 200 OK
 Content-Type: application/json
 
 []
