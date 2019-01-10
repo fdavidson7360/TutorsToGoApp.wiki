@@ -49,7 +49,7 @@ Content-Type: application/json; charset=utf-8
           "id": "Mydsdus89890apPXlas",
           "pic": "https://www.amazon.com/s3/pic.jpg",
           "username": "lemmetutoryou97",
-          "promo_message": "I'm very passionate about teaching Mathematics",
+          "promo_message": "I live breathe love Organic Chemistry. Always wanted to study medicine since I was a kid",
           "rating": -1,
           "num_user_ratings": 0,
           "links": [
@@ -65,6 +65,6 @@ Content-Type: application/json; charset=utf-8
 Content-Type: application/json
 
 {
-    "error": "12345 is not a valid course id"
+    "error": "Invalid tutor id's",
 }
 ```
