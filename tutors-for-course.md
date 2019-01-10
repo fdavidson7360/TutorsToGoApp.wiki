@@ -37,7 +37,7 @@ Content-Type: application/json; charset=utf-8
 
 ### No tutors available
 ```js
-HTTP/1.1 200 OK
+HTTP/1.1 404 Not Found
 Content-Type: application/json
 
 []
