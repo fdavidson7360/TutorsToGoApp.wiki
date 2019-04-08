@@ -11,12 +11,10 @@ Host: www.somewhere.com
 Content-Type: application/json
 
 {
+    "email": "john.doe@tsu.edu",
     "firstname": "john",
     "lastname": "doe",
-    "email":    "john.doe@tsu.edu",
-    "password": "base64encodedpassword",
-    "use_email_as_username": false,
-    "username": "jd"
+    "password": "base64encodedpassword"
 }
 ```
 
